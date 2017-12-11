@@ -5,7 +5,7 @@ A company employee approves a drop off created by a user when the user physicall
 
 Normal User or Organization User
 
-1)Click on the Register Link.
+1)Click on the Register Link.<br/>
 2)Provide your details and login.
 3)Once logged in you can see your profile page. You can edit your profile here.
 4)Click on the sell link to go to a selling page.
