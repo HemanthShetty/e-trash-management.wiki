@@ -9,9 +9,9 @@ Normal User or Organization User
 2)Provide your details and login.<br/>
 3)Once logged in you can see your profile page. You can edit your profile here.<br/>
 4)Click on the sell link to go to a selling page.<br/>
-5)By 'sell' we mean you sell your Electronic Trash to us. A normal user can only sell E-trash to us by <br/> physically dropping off E-Trash at our collection point. We need this information to manage our supply chain so<br/> we don't allow users to just randomly show up and sell us their E-Trash.<br/>
-6) The user has to select a collection point where he wants to drop off his E-Waste. In the sell page you can<br/> see a google maps interface with black markers denoting your collection point location. Your profile address is<br/> taken as the default location. You can search for any other locations in the search bar using google<br/> maps API.
-7) Once a user selects a collection point he can click next and go to the sell items page. The user can select<br/> which items he wants to sell and click sell. A drop-off is created. It's status must be updated by<br/> the employee.
+5)By 'sell' we mean you sell your Electronic Trash to us. A normal user can only sell E-trash to us by <br/> physically dropping off E-Trash at our collection point. We need this information to manage our supply chain <br/> so we don't allow users to just randomly show up and sell us their E-Trash.<br/>
+6) The user has to select a collection point where he wants to drop off his E-Waste. In the sell page you can<br/> see a google maps interface with black markers denoting your collection point location. Your profile address<br/> is taken as the default location. You can search for any other locations in the search bar using maps API.<br/>
+7) Once a user selects a collection point he can click next and go to the sell items page.The user can select<br/> which items he wants to sell and click sell. A drop-off is created. It's status must be updated by the employee.
 8) Organization user can schedule a pickup.<br/>
 
 Company Employee
