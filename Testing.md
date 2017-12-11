@@ -16,15 +16,20 @@ Normal User or Organization User
 
 Company Employee
 
-1)Click on the Register Link.
-2)Provide your details and login as a company employee.
-3)Once logged in you can see your profile page. You can edit your profile here.
-4)Click on the collection point list to see the list of collection points. At the beginning there are none. You can create a collection point by pressing the '+' glyph icon symbol.
-5)Create a collection point by providing the address details.
-6) You can also delete a collection point.
-7) Click on the catalog to go to the catalog page. You can add items to the catalog of items. Different items in the catalog could be items like old TVs, mobiles and old computers. We also specify how many of these we items we have in our inventory. We can edit the catalog.
-8) In the collection point page , the employee can click on a collection point. He can see all the drop-offs created by users for that location. When an employee physically collects the E-Waste items from the user he can approve the drop-off status as collected. These items then get added to the inventory and catalog is updated automatically.
-9) User can only sell items that are there in the catalog. And catalog can only be edited by the employee.
+1)Click on the Register Link.<br/>
+2)Provide your details and login as a company employee.<br/>
+3)Once logged in you can see your profile page. You can edit your profile here.<br/>
+4)Click on the collection point list to see the list of collection points. At the beginning there are none.<br/> 
+  You can create a collection point by pressing the '+' glyph icon symbol.<br/>
+5)Create a collection point by providing the address details.<br/>
+6) You can also delete a collection point.<br/>
+7) Click on the catalog to go to the catalog page. You can add items to the catalog of items. Different items<br/> 
+in the catalog could be items like old TVs, mobiles and old computers. We also specify how many of these <br/>
+we items we have in our inventory. We can edit the catalog.<br/>
+8) In the collection point page , the employee can click on a collection point. He can see all the drop-offs<br/> created by users for that location. When an employee physically collects the E-Waste items from the user <br/>
+he can approve the drop-off status as collected. These items then get added to the inventory and catalog <br/>
+is updated automatically.
+9) User can only sell items that are there in the catalog. And catalog can only be edited by the employee.<br/>
 
 Anonymous Employee
 1) See the about page.
