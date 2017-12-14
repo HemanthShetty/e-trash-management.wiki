@@ -1,3 +1,7 @@
+You can refer to the following video - https://www.youtube.com/watch?v=LAOwZuyYxso&feature=youtu.be
+
+One thing that was missed in the video was that catalog is updated when a customer drop off is approved. If  the company had 3 mobile phones in the beginning. If a customer drops off one more mobile phone the company will have 4 mobile phones in it's catalog.
+
 1)Click on the Register Link.
 
 2)Provide your details and login.
